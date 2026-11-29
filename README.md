@@ -77,10 +77,10 @@ Alternatively, execute `TestRunner.java` from IntelliJ IDEA.
 | Pass Percentage | 93.83% |
 
 *Execution results are from the recorded test run. Failed scenarios are retained transparently for debugging and test evidence.*
-
+**Known Application Issues:** The 5 failed scenarios are known application issues identified during test execution. These failures are documented for transparency and further investigation.
 ## Test Evidence
 
-Passed and failed scenario screenshots and execution reports will be maintained in the project documentation.
+Execution reports and scenario screenshots are available in the `docs/test-evidence/` directory for reference and debugging.
 
 ## Author
 
@@ -88,7 +88,7 @@ Passed and failed scenario screenshots and execution reports will be maintained 
 
 QA Automation Engineer
 
-**Skills:** Selenium Java | Cucumber BDD | TestNG | Maven | Playwright | API Testing
+**Skills:** Selenium WebDriver | Java | Cucumber BDD | TestNG | Maven | Page Object Model (POM) | Git & GitHub
 
 ---
 
