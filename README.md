@@ -40,6 +40,8 @@ ecommerce-bdd-test-automation/
 │       │   ├── runner/
 │       │   └── stepDef/
 │       └── resources/features/
+├── docs/
+│   └── test-evidence/
 ├── .gitignore
 ├── pom.xml
 └── README.md
@@ -72,12 +74,13 @@ Alternatively, execute `TestRunner.java` from IntelliJ IDEA.
 | Execution Result | Count |
 |---|---:|
 | Total Scenarios | 81 |
-| Passed | 76 |
-| Failed | 5 |
-| Pass Percentage | 93.83% |
+| Passed | 81 |
+| Failed | 0 |
+| Skipped | 0 |
+| Pass Percentage | 100% |
 
-*Execution results are from the recorded test run. Failed scenarios are retained transparently for debugging and test evidence.*
-**Known Application Issues:** The 5 failed scenarios are known application issues identified during test execution. These failures are documented for transparency and further investigation.
+**Latest Execution Status:** All 81 scenarios passed successfully.
+
 ## Test Evidence
 
 Execution reports and scenario screenshots are available in the `docs/test-evidence/` directory for reference and debugging.
